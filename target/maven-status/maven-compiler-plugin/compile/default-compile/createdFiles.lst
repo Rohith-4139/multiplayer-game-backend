@@ -1,0 +1,9 @@
+com\rohith\game\GameController.class
+com\rohith\game\WebSocketConfig.class
+com\rohith\game\GameWebSocketController.class
+com\rohith\game\MultiplayerGameApplication.class
+com\rohith\game\GameController$RegisterRequest.class
+com\rohith\game\MatchmakingService.class
+com\rohith\game\GameRoom.class
+com\rohith\game\GameStateMessage.class
+com\rohith\game\Player.class
